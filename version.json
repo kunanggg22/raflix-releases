@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "0.1.6",
-  "downloadUrl": "https://github.com/kunanggg22/idlix-releases/releases/download/v0.1.6/idlix-v7.apk",
-  "sha256": "642d24b9fc34d0560802dc503dcecdaf495713ecb5e4ec8cea05e6f3a25925e2",
-  "notes": "bersih-bersih: cleartext HTTP dimatikan, kode mati dibuang"
+  "versionCode": 8,
+  "versionName": "0.1.7",
+  "downloadUrl": "https://github.com/kunanggg22/idlix-releases/releases/download/v0.1.7/idlix-v8.apk",
+  "sha256": "857ad31f71f3f8472957b4a06a6a914b5fd7b7bd7fbd3647ec3cd3b5ec4cac5e",
+  "notes": "Tap video sekarang langsung menyembunyikan overlay kontrol (tidak menunggu 3 detik); tombol play/setting tetap berfungsi."
 }
