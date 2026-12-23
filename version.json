@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.1.7",
-  "downloadUrl": "https://github.com/kunanggg22/idlix-releases/releases/download/v0.1.7/idlix-v8.apk",
-  "sha256": "857ad31f71f3f8472957b4a06a6a914b5fd7b7bd7fbd3647ec3cd3b5ec4cac5e",
-  "notes": "Tap video sekarang langsung menyembunyikan overlay kontrol (tidak menunggu 3 detik); tombol play/setting tetap berfungsi."
+  "versionCode": 9,
+  "versionName": "0.2.0",
+  "downloadUrl": "https://github.com/kunanggg22/raflix-releases/releases/download/v0.2.0/raflix-v9.apk",
+  "sha256": "c4e5395e687abd7a47a9a3f65f032496e4e2dd8af6dea010b02bd26bd8039e4a",
+  "notes": "Nama dan ikon baru: Raflix. Package baru com.raflix.browse \u2014 perlu install ulang sekali (tidak menimpa IDLIX Browse)."
 }
