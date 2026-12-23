@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.2.1",
-  "downloadUrl": "https://github.com/kunanggg22/raflix-releases/releases/download/v0.2.1/raflix-v10.apk",
-  "sha256": "103711c509954d0af2310c08eb049cbd1ef1b87d9e56eda26211e2502af4b96c",
-  "notes": "Nama dan ikon baru: Raflix. Update berjalan seperti biasa di atas IDLIX Browse lama (package sama, kunci sama)."
+  "versionCode": 11,
+  "versionName": "0.2.2",
+  "downloadUrl": "https://github.com/kunanggg22/raflix-releases/releases/download/v0.2.2/raflix-v11.apk",
+  "sha256": "55ed8b149db215f703b54186f6005e14ed176a79e227d5069874ee64e2ba89dc",
+  "notes": "Branding di WebView ikut diganti: teks dan logo IDLIX jadi Raflix."
 }
